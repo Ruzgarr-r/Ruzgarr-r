@@ -1,0 +1,215 @@
+{
+ "key": "5107f5de",
+ "stars": 0,
+ "contributions": 53,
+ "repos": 5,
+ "followers": 0,
+ "languages": [
+  [
+   "Vue",
+   89565
+  ],
+  [
+   "JavaScript",
+   49718
+  ],
+  [
+   "HTML",
+   2308
+  ],
+  [
+   "CSS",
+   680
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 10,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [
+  {
+   "name": "OpenRevLoader",
+   "url": "https://github.com/Ruzgarr-r/OpenRevLoader",
+   "text": "OpenRevLoader Source Code.",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "source-engine",
+    "source-engine-games",
+    "steam-emulator",
+    "win32",
+    "win32-cpp",
+    "openrevloader",
+    "revloader"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "OpenRevLoader",
+   "url": "https://github.com/Ruzgarr-r/OpenRevLoader",
+   "text": "OpenRevLoader Source Code.",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "source-engine",
+    "source-engine-games",
+    "steam-emulator",
+    "win32",
+    "win32-cpp",
+    "openrevloader",
+    "revloader"
+   ]
+  },
+  {
+   "name": "Chevstrap",
+   "url": "https://github.com/Ruzgarr-r/Chevstrap",
+   "text": "Chevstrap is a third-party Android launcher for Roblox, based on Bloxstrap and specifically designed for Android.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Solar-Tweaks",
+   "url": "https://github.com/Ruzgarr-r/Solar-Tweaks",
+   "text": "Solar Tweaks is a tool for tweaking and customizing Lunar Client. Give yourself an upgrade in your gaming experience.",
+   "fork": false,
+   "stars": 0,
+   "language": "Vue",
+   "topics": [
+    "electron",
+    "lunarclient",
+    "minecraft",
+    "solartweaks"
+   ]
+  },
+  {
+   "name": "local_rcc",
+   "url": "https://github.com/Ruzgarr-r/local_rcc",
+   "text": "🏠 Selfhosted game servers for the latest versions of Roblox.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Ruzgarr-r",
+   "url": "https://github.com/Ruzgarr-r/Ruzgarr-r",
+   "text": "Yo whats up!",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
